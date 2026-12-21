@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <l>
+        <li>Apple</li>
+        <li>mango</li>
+        <li>orange</li>
+    </ul>
+     <button id="result">add item</button>
+    <script>
+        document.getElementById("select").addEventListener("click",function(){
+        let element = document.createElement("li")
+        element.textContent = ("banana")
+        document.getElementById("select").appendChild(element)
+        })
+    </script>
+</body>
+</html>
